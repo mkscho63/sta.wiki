@@ -5,4 +5,6 @@ Starships
 Small Craft (shuttles or other ships that would fit in a bay or hangar)
 Extended Tasks (or at least a window to track extended tasks)
 
-![](https://imgur.com/a/g4R05FH)
+P1 Sample Actor List
+![](https://i.imgur.com/GWiMafB.png)
+
