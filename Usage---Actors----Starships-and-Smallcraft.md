@@ -1,6 +1,7 @@
 ## Starships
 P1 Sample Starship Sheet
-![](https://i.imgur.com/N0q4UlB.png)
+
+![](https://i.imgur.com/i2IZq7Y.png)
 
 The starship sheet is very similar to the character sheet with a few differences I will list here:
 Shields, Power, and Crew replace Stress and Determination (Reputation is removed)
@@ -11,10 +12,15 @@ Damage Report section replaces Injuries to track major damage to various systems
 Systems can track the number of Breaches against each individual System
 Launch Bay replaces Focuses and more will be explained on that later
 
+P2 Small Craft Sample Sheet
+
+![](https://i.imgur.com/x4hBDYh.png)
+
 Small craft are essentially reduced versions of starships that are capable of being "owned" by starships. They have similar values but are missing properties like Crew Support and Launch Bay.
 
-P2 Launch Bay
+P3 Launch Bay
 
+![](https://i.imgur.com/farPzOr.png)
 
 Foundry lacks the ability to associate actors to other actors so in order to associate them together, there needed to be an in between "item", in this instance it is called the smallcraftcontainer.
 
