@@ -6,17 +6,6 @@
 ### [Extended Tasks](https://github.com/mkscho63/sta/wiki/Usage---Actors----Extended-Tasks)
 ### [Scene Traits]
 ## [Items]
-### [Armor]
-### [Weapons]
-### [Focus]
-### [Injury]
-### [Item]
-### [Log]
-### [Milestone]
-### [Small Craft Container]
-### [Talent]
-### [Trait]
-### [Value]
 ## [Other]
 ### [Momentum and Threat Trackers](https://github.com/mkscho63/sta/wiki/Momentum-Threat-Tracker)
 ### [Combat Tracker]
