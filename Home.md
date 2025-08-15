@@ -71,6 +71,12 @@ Streamlined for quick GM use.
 - Tabs: **Character** (Attributes, Disciplines, Resistances), **Traits**.
 - Swaps out stress for Personal Threat and removed unneeded fields and tracks.
 
+**2e NPC Tiers:**
+- **Minor** — **no** personal threat
+- **Notable** — **personal threat 3**
+- **Major** — **personal threat 6 + number of Values**  
+  *(The sheet sets this dynamically based on your selection.)*
+
 ---
 
 ### Starship
@@ -120,12 +126,6 @@ A dedicated sheet for long-term work:
 In **Game Settings → Default Document Sheets**, choose which sheet new actors use (**1e**, **2e**, or **NPC**).  
 You can override per actor.
 
-**2e NPC Tiers:**
-- **Minor** — **no** personal threat
-- **Notable** — **personal threat 3**
-- **Major** — **personal threat 6 + number of Values**  
-  *(The sheet sets this dynamically based on your selection.)*
-
 ---
 
 ## Item Types
@@ -148,14 +148,13 @@ You can override per actor.
 
 - **Stress Bar (PC)** — **Auto-calculated** from stats; updates when stats change and when damage is applied.  
   Talents/Traits like **Tough**/**Resolute** adjust this automatically.
-- **Personal Threat (PC & 2e NPCs)** — Personal threat **track** on PCs (2e) and per **NPC tier** in 2e (see above). Values set dynamically.
-- **Complication Range** — Adjusts automatically on relevant rolls (Traits, Momentum/Threat spends, scene effects).
+- **Personal Threat (2e NPCs)** — Personal threat **track** on **NPC tier** in 2e (see above). Values set dynamically.
+- **Complication Range** — Adjusts automatically on active scene (Traits, Momentum/Threat spends, scene effects).
 - **Task Rolls** — Choose Attribute + Discipline (or 2e: *Set Reputation as Discipline* when appropriate), apply Focus if relevant, roll vs Difficulty, apply comp range automatically.
-- **Damage Rolls** — Challenge Dice with weapon effects (e.g., **Vicious, Knockdown, Piercing**) applied automatically; Stress/Shields reduced accordingly.
-- **Resistance** — Auto-applied before Stress/Shields are affected.
+- **Damage Rolls** — Challenge Dice with weapon effects (e.g., **Vicious, Knockdown, Piercing**) applied automatically.
 - **Starship Combos** — Rolls can combine a **crew member’s Attribute/Discipline** with the **ship’s Systems/Departments** automatically.
-- **Shields** — Tracked like Stress; adjust automatically on damage.
-- **Scene Traits** — Scene-level modifiers (like Complication Range changes) apply to all rolls until removed.
+- **Shields** — Tracked like Stress.
+- **Scene Traits** — Scene-level Complication Range changes apply to all rolls until removed.
 - **Chat Cards** — Clear task result readouts in chat for table visibility.
 
 ---
