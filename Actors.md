@@ -56,24 +56,24 @@ The small craft sheet mirrors the starship sheet but does not include a Crew Sup
 
 Scene Traits Actor
 
-<img width="765" height="725" alt="image" src="https://github.com/user-attachments/assets/807cfcaf-8413-4b8b-9b57-abbf23f0494b" />
+<img width="456" height="461" alt="image" src="https://github.com/user-attachments/assets/8e7a23eb-5c3e-4530-9b60-c608cf2fed87" />
 
 You can drag a Scene Traits actor into a scene to set environmental traits like “dark,” “cold,” or “smelly.” If you add a trait like "Complication Range +1", it temporarily adjusts the default complication range for all rolls in that scene. Removing the trait returns it to normal.
 
 Extended Tasks Sheet
 
-<img width="276" height="225" alt="image" src="https://github.com/user-attachments/assets/7307527d-6139-41bd-9312-602ab461c2ae" />
+<img width="765" height="725" alt="image" src="https://github.com/user-attachments/assets/807cfcaf-8413-4b8b-9b57-abbf23f0494b" />
 
 The Extended Tasks sheet allows you to set the length of a work track, difficulty, magnitude, and resistance for long-term tasks. You can also add notes about what the task involves.
 
 Setting Actor Sheet Types
 
-<img width="456" height="462" alt="image" src="https://github.com/user-attachments/assets/12d22a49-1424-4883-8dac-7dd21317656f" />
+<img width="276" height="225" alt="image" src="https://github.com/user-attachments/assets/7307527d-6139-41bd-9312-602ab461c2ae" />
 
-<img width="653" height="542" alt="image" src="https://github.com/user-attachments/assets/0c3cfe55-93b9-4331-8dd2-662f37f3e235" />
+<img width="456" height="462" alt="image" src="https://github.com/user-attachments/assets/12d22a49-1424-4883-8dac-7dd21317656f" />
 
 In the settings menu under Default Document Sheets, you can choose whether a new actor uses the 1e, 2e, or NPC sheet by default. You can also override this on a per-actor basis, allowing you to mix 1e, 2e, and NPC sheets in the same game.
 
 For 2e NPCs, you can choose whether they are Minor (no personal threat), Notable (personal threat 3), or Major (personal threat
 
-<img width="456" height="461" alt="image" src="https://github.com/user-attachments/assets/8e7a23eb-5c3e-4530-9b60-c608cf2fed87" />
+<img width="653" height="542" alt="image" src="https://github.com/user-attachments/assets/0c3cfe55-93b9-4331-8dd2-662f37f3e235" />
