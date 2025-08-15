@@ -68,8 +68,8 @@ A full sheet for player-controlled characters.
 ### Non-Player Character (NPC)
 
 Streamlined for quick GM use.
-- Tabs: **Stats** (Attributes, Disciplines, Resistances), **Talents**, **Attacks** (pre-set weapon/ability buttons).
-- Rolls are one-click and optimized for speed.
+- Tabs: **Character** (Attributes, Disciplines, Resistances), **Traits**.
+- Swaps out stress for Personal Threat and removed unneeded fields and tracks.
 
 ---
 
