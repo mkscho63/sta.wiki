@@ -200,7 +200,7 @@ You can override per actor.
 ---
 
 ## Further Reading
-- [[Actor-Sheets]] — All actor sheet tabs with screenshots and notes  
-- [[Item-Types]] — Fields and usage examples for every item type  
-- [[Automation]] — What the system does for you during play
+- [[Actors]] (https://github.com/mkscho63/sta/wiki/Actors)
+- [[Item]] (https://github.com/mkscho63/sta/wiki/Items)
+- [[Extras]] (https://github.com/mkscho63/sta/wiki/Extras)
 
