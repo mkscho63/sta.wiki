@@ -135,4 +135,72 @@ You can override per actor.
 - **Focus** — Name + description (specialised expertise applied to rolls).
 - **Trait** — Name, **quantity** (stacking), and description. Use quantity to avoid duplicate entries.
 - **Character Weapon** — Name; flags like **Opportunity/Escalation**, **Stun/Deadly**; **Range**; properties (**Accurate, Area, Charge, Cumbersome**, etc.); description.
-- **It**
+- **Item (Gear)** — Name, **quantity**, **Opportunity/Escalation** cost (if any), and description.
+- **Log Sheet** — Name; auto-pulls the actor’s **Values**; mark each Value as **Unused**, **Used Positively**, **Used Negatively**, or **Challenged** for that mission; description.
+- **Milestone** — Name; checkbox if it’s an **Arc**; if so, set **required steps**; select **associated Logs** from a dropdown; description.
+- **Small Craft Container** — Name; pick **Small Craft Type** from a dropdown of system small craft; **quantity**; description.  
+  *Convenience link to open the small craft actor (actors can’t be embedded inside actors).*
+- **Starship Weapon** — As per Character Weapon but for vessels (range/damage/effects appropriate to ships).
+
+---
+
+## Automation Features
+
+- **Stress Bar (PC)** — **Auto-calculated** from stats; updates when stats change and when damage is applied.  
+  Talents/Traits like **Tough**/**Resolute** adjust this automatically.
+- **Personal Threat (PC & 2e NPCs)** — Personal threat **track** on PCs (2e) and per **NPC tier** in 2e (see above). Values set dynamically.
+- **Complication Range** — Adjusts automatically on relevant rolls (Traits, Momentum/Threat spends, scene effects).
+- **Task Rolls** — Choose Attribute + Discipline (or 2e: *Set Reputation as Discipline* when appropriate), apply Focus if relevant, roll vs Difficulty, apply comp range automatically.
+- **Damage Rolls** — Challenge Dice with weapon effects (e.g., **Vicious, Knockdown, Piercing**) applied automatically; Stress/Shields reduced accordingly.
+- **Resistance** — Auto-applied before Stress/Shields are affected.
+- **Starship Combos** — Rolls can combine a **crew member’s Attribute/Discipline** with the **ship’s Systems/Departments** automatically.
+- **Shields** — Tracked like Stress; adjust automatically on damage.
+- **Scene Traits** — Scene-level modifiers (like Complication Range changes) apply to all rolls until removed.
+- **Chat Cards** — Clear task result readouts in chat for table visibility.
+
+---
+
+## Extras & Tools
+
+**Momentum & Threat Tracker**
+- Floating tracker (position configurable).  
+- Permissions control who can adjust values.  
+- Minimise button; quick-roll icons for **d6 (CD)** and **d20 (Task)**.  
+- *Comm badge* icon opens the **NPC Ship & Crew Roll** dialog.
+
+**NPC Ship & Crew Roll Dialog**
+- Appears when **no token is selected**.  
+- Enter basic ship stats and choose **Crew Quality**: *Basic, Proficient, Talented, Exceptional*.  
+- Supports Focus/Determination toggles and Difficulty adjustments.  
+- If tokens are selected, the dialog uses **selected starship + character** automatically.
+
+**Popcorn-Style Combat Tracker**
+- Optional “next-to-act” narrative tracker (no fixed initiative).  
+- Toggle in system settings.
+
+**Settings Highlights**
+- Allow **multiple complications** per roll.  
+- Permissions for **Momentum/Threat** editing.  
+- Max **Reputation** (1e/2e) and **Momentum** cap.  
+- Tracker **screen position**.  
+- Enable/disable **Momentum/Threat chat** messages.  
+- Turn **Popcorn combat** on/off.
+
+---
+
+## Edition Notes (1e vs 2e)
+
+- **Reputation Track:** 1e default **20**; 2e default **5**.  
+- **Determination:** Default length **3** (both editions).  
+- **Starships:**  
+  - 1e uses a **Power** track.  
+  - 2e uses **Reserve Power** (checkbox) and **Shaken** status.
+- **2e NPC Tiers:** Minor (no personal threat), Notable (3), Major (**6 + Values**).
+
+---
+
+## Further Reading
+- [[Actor-Sheets]] — All actor sheet tabs with screenshots and notes  
+- [[Item-Types]] — Fields and usage examples for every item type  
+- [[Automation]] — What the system does for you during play
+
