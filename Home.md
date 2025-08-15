@@ -1,12 +1,13 @@
 # Star Trek Adventures – Foundry VTT System Guide
 
-This guide explains how to use the **Star Trek Adventures (STA)** system in Foundry Virtual Tabletop.  
-It covers actor sheets, item types, automation features, and GM tools.  
-The system supports both **1st Edition** and **2nd Edition** rules, automatically adapting where mechanics differ.
+This guide explains how to use the **Star Trek Adventures (STA)** system in Foundry Virtual Tabletop as implemented in this world.  
+It covers actor sheets, item types, automation features, and table tools.  
+The system supports both **1st Edition** and **2nd Edition** rules.
 
 ---
 
 ## Table of Contents
+- [Quick Start (Working With Items)](#quick-start-working-with-items)
 - [Actor Types](#actor-types)
   - [Player Character (PC)](#player-character-pc)
   - [Non-Player Character (NPC)](#non-player-character-npc)
@@ -14,104 +15,124 @@ The system supports both **1st Edition** and **2nd Edition** rules, automaticall
   - [Small Craft](#small-craft)
   - [Scene Traits Actor](#scene-traits-actor)
   - [Extended Tasks](#extended-tasks)
+  - [Choosing Actor Sheet Types](#choosing-actor-sheet-types)
 - [Item Types](#item-types)
 - [Automation Features](#automation-features)
 - [Extras & Tools](#extras--tools)
-- [Quick Tips](#quick-tips)
+- [Edition Notes (1e vs 2e)](#edition-notes-1e-vs-2e)
+- [Further Reading](#further-reading)
+
+---
+
+## Quick Start (Working With Items)
+
+- You can create items **in the sidebar** and drag them onto an actor, **or** create them **directly on the actor sheet** using the **“+”** at the top of the relevant section. Either approach works.
+- If you try to drop an **incompatible item** on an actor, you’ll get a clear error (e.g., “This actor cannot hold a Starship weapon.”). Use the correct item type (e.g., **Character Weapon** for PCs).
 
 ---
 
 ## Actor Types
 
-| Actor Type | Description | Tabs | Key Automation |
-|------------|-------------|------|----------------|
-| **Player Character (PC)** | Full-featured sheet for player-controlled characters. Tracks stats, gear, and story details. | **Overview** – Attributes, Disciplines, Stress, Determination, Momentum, Personal Threat.<br>**Skills** – Focuses and Specialisations.<br>**Talents** – Unique abilities.<br>**Equipment** – Gear and weapons.<br>**Notes** – Biography & details. | Stress bar auto-calculated from stats.<br>Personal Threat bar (STA 2e).<br>Complication range adjusts automatically.<br>Weapons roll Task + Damage in one click.<br>Focuses apply critical range automatically. |
-| **Non-Player Character (NPC)** | Streamlined sheet for GMs to run adversaries quickly. | **Stats** – Attributes, Disciplines, Resistances.<br>**Talents** – NPC abilities.<br>**Attacks** – Pre-set weapons & abilities. | Task + Damage rolled together.<br>Complication range applied automatically.<br>Stress & Resistance tracked automatically. |
-| **Starship** | Represents any vessel, from shuttles to starships. Can be controlled by players or GM. | **Systems & Departments** – Ship stats.<br>**Crew Roles** – Who is Captain, Helm, Tactical, etc.<br>**Weapons** – Shipboard armaments.<br>**Talents** – Ship upgrades. | Combines crew member stats with ship stats.<br>Shields tracked like Stress.<br>Ship weapons roll Task + Damage with effects. |
-| **Small Craft** | Same as Starship sheet but without Crew Support or Launch Bay. | **Systems & Departments**, **Weapons**, **Talents**. | Works identically to starships for rolls, minus large vessel features. |
-| **Scene Traits Actor** | An actor used to define environmental or situational traits. | **Traits List** only. | Traits like *"Complication Range +1"* adjust rolls automatically for the scene. |
-| **Extended Tasks** | Represents long-term work with progress tracking. | **Task Details**, **Work Track**, **Resistance**, **Magnitude**. | Rolls track work remaining, update automatically, and apply resistance. |
+### Player Character (PC)
+
+A full sheet for player-controlled characters.
+
+**Character Tab**
+- Top-left: **Portrait** and **Name**.
+- Tracks:
+  - **Reputation** *(2e default length: 5; 1e default length: 20; both configurable in settings)*  
+  - **Determination** *(default length: 3)*  
+  - **Stress** *(auto-calculated from stats; see Automation)*
+- Left column: **Attributes** and **Disciplines** with **checkboxes** — choose one of each for task rolls.  
+  - **2e option:** *Set Reputation as Discipline* for rolls that substitute Reputation.
+- Actions & controls:
+  - **Perform Task** — main task roll
+  - **Roll Acclaim** — end-of-campaign reputation changes
+  - **(1e only) Perform Challenge** — challenge roll
+  - **Stress Modifier** — manual adjustment box (for house rules)
+- Bottom area: **Species, Rank, Assignment**, and background details.
+
+**Traits Tab**
+- Manage: **Values, Talents, Focuses, Traits**, and **Belongings** (weapons, armor, gear).  
+- **Injuries** also appear here.  
+- Drag-and-drop from the Items directory is supported.
+
+**Development Tab**
+- **Character Log** (per-mission notes), **Milestones & Arcs** (progress tracking), and checklists for improvements.
+
+**Notes Tab**
+- Free-form text area for campaign notes, NPCs, and story details.
+
+---
+
+### Non-Player Character (NPC)
+
+Streamlined for quick GM use.
+- Tabs: **Stats** (Attributes, Disciplines, Resistances), **Talents**, **Attacks** (pre-set weapon/ability buttons).
+- Rolls are one-click and optimized for speed.
+
+---
+
+### Starship
+
+Single-page vessel sheet (players or GM).
+- Tracks:
+  - **Crew Support** — **dynamic from Scale**
+  - **Shields** — **dynamic from Systems/Departments and relevant Talents**
+  - **(2e)** **Reserve Power** and **Shaken** checkboxes
+  - **(1e)** **Power** track instead of Reserve Power
+  - **Scale** and **Resistance**
+- **Systems & Departments** list with values and **Breach column**.  
+  Breach thresholds change colour to indicate disabled/destroyed states.
+- **Perform Task** button and optional modifiers (Shields/Crew) if your table uses them.
+- Starship details (service date, mission profile, talents, traits, cargo) are kept on this page.
+
+---
+
+### Small Craft
+
+A lighter version of the Starship sheet:
+- No **Crew Support** (and no **Launch Bay**) section.
+- Otherwise functions like a starship for rolls and tracking.
+- Can be **linked to a character** via a *Small Craft Container* item (see Item Types).
+
+---
+
+### Scene Traits Actor
+
+An actor you can drop into a scene to set **environmental traits** (e.g., *dark*, *cold*, *smoky*).
+- Example: adding **“Complication Range +1”** raises the default complication range for **all rolls** in that scene.
+- Remove the trait to return to normal.
+
+---
+
+### Extended Tasks
+
+A dedicated sheet for long-term work:
+- Set **Work Track length**, **Difficulty**, **Magnitude**, and **Resistance**.
+- Add notes describing scope and approach.
+- Progress and resistance are tracked automatically by rolls.
+
+---
+
+### Choosing Actor Sheet Types
+
+In **Game Settings → Default Document Sheets**, choose which sheet new actors use (**1e**, **2e**, or **NPC**).  
+You can override per actor.
+
+**2e NPC Tiers:**
+- **Minor** — **no** personal threat
+- **Notable** — **personal threat 3**
+- **Major** — **personal threat 6 + number of Values**  
+  *(The sheet sets this dynamically based on your selection.)*
 
 ---
 
 ## Item Types
 
-| Item Type | Description | Example(s) |
-|-----------|-------------|------------|
-| **Talents** | Special rules or abilities for characters or ships. Can provide bonuses, actions, or rule exceptions. | *Bold* (character), *Advanced Shields* (ship) |
-| **Focuses** | Areas of expertise that expand the chance of critical success when relevant. | *Astrophysics*, *Starfleet Protocols* |
-| **Weapons** | Contain Task & Damage details. Roll both in one click with Challenge Dice effects applied automatically. | *Type-2 Phaser*, *Photon Torpedoes* |
-| **Values** | Guiding principles that can be challenged for Determination. Supported in STA 1e & 2e. | *The needs of the many outweigh the needs of the few* |
-| **Special Rules** | GM-created effects for scenarios. May grant abilities, hazards, or penalties. | *Environmental Hazard*, *Battlefield Conditions* |
-| **Equipment** | Gear or tools that are not weapons. | *Tricorder*, *Communicator*, *Medical Kit* |
-| **Injuries** | Conditions that impair the character temporarily or permanently. | *Broken Arm*, *Concussion* |
-| **Log Sheets** | Record missions, Value use, and challenges. | Campaign logs |
-| **Milestones** | Track character growth over arcs or missions. | Character milestone tracker |
-| **Small Craft Containers** | Links a small craft actor to a main sheet. | Shuttlecraft Bay entry |
-| **Starship Weapons** | Like character weapons but for vessels. | *Phaser Array*, *Disruptor Cannon* |
-
----
-
-## Automation Features
-
-| Feature | What It Does |
-|---------|--------------|
-| **Stress Bar Auto-Calculation** | Calculates your maximum Stress from stats and updates automatically when they change. Reduces automatically when damage is applied. |
-| **Personal Threat Bar** | Used mainly in STA 2e to track Threat points the GM can spend against your character. Can be adjusted manually or via rolls. |
-| **Complication Range Automation** | Adjusts automatically during rolls when Traits, Momentum/Threat spends, or effects change the range. |
-| **Task Rolls** | Attribute + Discipline added, Focus applied if relevant, Difficulty checked, and Complication range set automatically. |
-| **Damage Rolls** | Rolls Challenge Dice for damage, applies weapon effects like Vicious or Knockdown automatically. |
-| **Momentum & Threat Pools** | Shared pools update automatically when points are gained or spent, visible to all players and the GM. |
-| **Resistance** | Automatically applied to reduce damage before Stress/Shields are reduced. |
-| **Crew Actions** | Combines crew member stats with ship stats for rolls without manual calculation. |
-
----
-
-## Extras & Tools
-
-### Momentum and Threat Tracker
-Floating tracker with plus/minus controls.  
-- Can be restricted by user role in settings.  
-- Includes quick-roll icons for Challenge Dice and Task Rolls.  
-- Optional comm badge icon for NPC ship & crew rolls.
-
-### NPC Ship & Crew Roll Dialog
-Appears when no token is selected.  
-- Enter ship stats manually for NPC vessels.  
-- Choose crew quality (Basic, Proficient, Talented, Exceptional).  
-- Applies Focus, Determination, and Difficulty as needed.
-
-### Popcorn-Style Combat Tracker
-Optional initiative mode without fixed turn order.  
-- Can be toggled in system settings.  
-- Useful for narrative initiative.
-
-### Chat Cards
-Show roll results, Difficulty, successes, effects, and damage in chat.  
-- Makes it easy for the whole table to follow.
-
-### Settings Menu
-Configure system behaviour:  
-- Allow multiple complications per roll.  
-- Set Momentum/Threat permissions.  
-- Adjust maximum Reputation for 1e/2e.  
-- Set maximum Momentum.  
-- Move tracker position on screen.  
-- Enable/disable popcorn combat tracker.  
-- Control Momentum/Threat chat announcements.
-
----
-
-## Quick Tips
-
-- **Double-click** an item to open its details.  
-- **Right-click** a roll to add Threat, spend Momentum, or adjust Difficulty before rolling.  
-- Keep your **actor sheet open** — most automation works from sheet buttons.  
-- **GMs** can roll directly from NPC and starship sheets without selecting tokens first.  
-- Use **Scene Traits actors** for environmental modifiers that apply to all rolls in a scene.
-
----
-
-## Edition Notes
-> **STA 1e** – Full Power track for ships, 20-point Reputation track for PCs.  
-> **STA 2e** – Reserve Power checkbox for ships, Personal Threat bar for PCs, 5-point Reputation track.
+- **Value** — Name + description of a core belief or principle.
+- **Talent** — Name, optional **type/requirements** (e.g., species or attribute prerequisites), and description (what it does and when it applies).
+- **Focus** — Name + description (specialised expertise applied to rolls).
+- **Trait** — Name, **quantity** (stacking), and description. Use quantity to avoid duplicate entries.
+- **Character Weapon** — Name; flags like **Opportunity/Escalation**, **Stun/Deadly**; **Range**; properties (**Accurate, Area, Charge, Cumbersome**, etc.); description.
+- **It**
