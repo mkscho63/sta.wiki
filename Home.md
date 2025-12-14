@@ -200,6 +200,6 @@ You can override per actor.
 
 ## Further Reading
 - [[Actors]] (https://github.com/mkscho63/sta/wiki/Actors)
-- [[Item]] (https://github.com/mkscho63/sta/wiki/Items)
+- [[Items]] (https://github.com/mkscho63/sta/wiki/Items)
 - [[Extras]] (https://github.com/mkscho63/sta/wiki/Extras)
 
