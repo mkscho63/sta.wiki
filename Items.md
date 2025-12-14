@@ -56,7 +56,7 @@ A Milestone has a name, a checkbox if it was an Arc, and fields for how many ste
 
 <img width="612" height="360" alt="image" src="https://github.com/user-attachments/assets/d31ffb15-626e-4957-b94e-22b3ba3c6cef" />
 
-This is a special item that links a small craft actor to a main actor sheet. It includes the craft’s name, type (chosen from a dropdown), quantity, and description. It helps you access the small craft sheet easily from the main actor.
+This is a special item that links a small craft actor to a starship actor sheet. It includes the craft’s name, type (chosen from a dropdown), quantity, and description. It helps you access the small craft sheet easily from the main actor.
 
 ### Starship Weapon
 
