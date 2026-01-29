@@ -2,6 +2,8 @@
 
 In Star Trek Adventures, items can be created either in the sidebar and dragged onto actor sheets or directly within the actor sheet by pressing the plus (+) icon at the top of the items section. The system will prevent you from adding incompatible items to an actor (e.g., you can’t place a starship weapon on a character).
 
+Note: Enable rolling for any item as a weapon by adding (xCD) to the item description, where x = x,1,2,3,4,5,6,7,8,9,0
+
 ## Item Types
 
 ### Value
