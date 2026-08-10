@@ -184,7 +184,7 @@ You can override per actor.
 - Tracker **screen position**.  
 - Enable/disable **Momentum/Threat chat** messages.  
 - Turn **Popcorn combat** on/off.
-- Add a custom **initiative formula**, see the extras page for full details.
+- Add a custom **initiative formula**, see the [[Extras]] (https://github.com/mkscho63/sta/wiki/Extras) page for full details.
 
 ---
 
