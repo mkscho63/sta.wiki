@@ -46,12 +46,32 @@ Enable or disable sending Momentum/Threat updates to chat.
 
 Turn off the popcorn-style combat tracker if you don’t want to use it.
 
+### Using custom Initiative
 
+Within the settings menu you can add a custom formula for calculating initiative, you can use any actor attribute of combination thereof in this formula, to view the full list of valid options you can expand the tracked resource list in the combat tracker settings.
 
+<img width="473" height="684" alt="image" src="https://github.com/user-attachments/assets/f9555cf1-f99a-488d-bfcc-6f0f33b7159d" />
 
+If you wanted initiative to be a combination of daring and command then you can add (or subtract) them together as such:
 
+@attributes.daring.value + @disciplines.command.value
 
+You can mix ship and character options together so that a number displays in all cases, where a field is not valid for an actor type, the system assumes 0 for this field. So, you could have:
 
+@attributes.daring.value + @disciplines.command.value + @scale
 
+Which would show you daring and command for a character and scale for a ship.
 
+As in some custom rules talents or traits can modify the initiative value, then you can also do a regex type lookup for a name in the actors items, in the case of "Improved Reaction Control Systems" you could include:
 
+@items.ImprovedReactionControlSystems(-1)
+
+Note that the name is provided without spaces and that the modifier this causes is in parentheses at the end of the expression. You do not need to add the Improved Reaction Control Systems to the character sheet without spaces, only in the calculation.
+
+So, your calculation could look like:
+
+@attributes.daring.value + @disciplines.command.value + @scale + @items.ImprovedReactionControlSystems(-1)
+
+Once this is done, change the tracked resource (as in the image above), to be customInitiative
+
+If you don not want to use this feature, ignore the box in settings, and choose any other resource you would prefer to track.
