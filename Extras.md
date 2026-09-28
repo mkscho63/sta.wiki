@@ -24,7 +24,19 @@ By default, the system uses a "popcorn" style combat tracker that does not rely 
 
 <img width="264" height="321" alt="image" src="https://github.com/user-attachments/assets/71058077-b835-412d-b6c6-4af104df6507" />
 
-When you make a task roll, a chat card appears showing who made the roll, what was rolled, and the outcomes. This makes it easy for everyone to follow along.
+When you make a task roll, a chat card appears showing who made the roll, what was rolled, and the outcomes. This makes it easy for everyone to follow along. You can reroll part of your roll by selecting reroll from the chat card.
+
+## Ship Roster
+
+Ship roster allows you to view all of the ships in your system side by side. You will see the crew broken down by characters, Supporting Characters, NPCs and Incidental NPCs. You can make rolls for any selected crew and ship by either free selection of attributes, or, by choosing one of the drop down actions.
+
+You can change to the ship roster view which allows you to view the crew stats side by side.
+
+If you click on a crew member or starship text then the actor sheet will be opened.
+
+You can drag from the actor image onto the canvas to save searching for them in the side bar.
+
+By selecting the checkboxes at the top of the sheet you can limit your view to only those on the active canvas, or choose to include small craft in the list.
 
 ## Settings Menu
 
